@@ -1,10 +1,8 @@
-# app/logic/reverse.R
-
 box::use(
-  stringi[stri_reverse]
+  stringi[stri_reverse],
 )
 
 #' @export
 reverse_words <- function(text) {
-  stringi::stri_reverse(text)
+  stri_reverse(text)
 }
