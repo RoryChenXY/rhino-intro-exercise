@@ -1,6 +1,8 @@
 # rhino-intro-exercise
 Exercise rhino app for intro-to-rhino workshop
 
+Recording: https://www.youtube.com/watch?v=4-oFn82i83E&t=822s
+
 Slides Repo: https://github.com/RoryChenXY/rhino-intro-rladiessyd
 
 Slides: https://rorychenxy.github.io/rhino-intro-rladiessyd/slides/intro-to-rhino.html
